@@ -6,10 +6,14 @@ This section will explain how to find the calculator app on your android phone a
 
 Locating the app on your phone begins by looking at the home screen. 
 
+![Android Home Screen](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/Screenshot_20220815-134037_One%20UI%20Home.jpg?raw=true)
+
 1. Place your finger at the bottom of your phone screen and drag up to access all the apps installed on your phone.  
 2. You can locate the app by looking for the calculator app visually or tapping the search bar at the top of the screen. Doing so will open your keyboard to enter text. The icon for the calculator will appear. 
 
-[insert picture}
+
+
+
 
 ## Using the App
 
