@@ -5,7 +5,7 @@ This section will explain how to find the calculator app on your android phone a
 ### Detailed Overview
 You will learn how to locate and open the calculator app.  
 
-You will also learn how to use the following basic mathematic operations in the Calculator App:
+You will also learn how to use the following basic mathematic operations in the calculator app:
 * Addition
 * Subtraction
 * Multiplication
@@ -37,10 +37,10 @@ Now that the app is open you can use it to perform a basic addition problem.
 
 ![Calculator](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/calculator.jpg)
 
-1. Input the first number from your math problem.
-2. Press +.
-3. Input your next number.
-4. Press = to view the answer. 
+1. Input the first number from your math problem
+2. Press +
+3. Input your next number
+4. Press = to view the answer
 
 ### Completing Additional Mathematical Operations
 If you would like to use different functions, use the following symbols for the mathematic operations below. 
