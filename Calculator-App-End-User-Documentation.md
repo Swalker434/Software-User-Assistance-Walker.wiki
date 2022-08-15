@@ -1,4 +1,4 @@
-# Using the Android Mobile Calculator App
+# Summary
 
 This section will explain how to find the calculator app on your android phone and how to use it. With the app you will be able to solve math problems using addition, subtraction, division, and multiplication. Clearing the data on the calculator and backspacing typos will also be covered below. Additionally there are features that allow you to convert units of measurements and use a scientific calculator. 
 
@@ -18,7 +18,7 @@ In the event that an error occurs, you will be able to:
 #### Example
 You will learn how to calculate the basic cost of a meal before taxes. For example, A grandmother gets a $2 soup and $1 drink and would like to figure out her total cost before taxes.
 
-
+#Using the Calculator App
 ## Locating the Calculator App
 
 Locating the app on by starting at the home screen. 
