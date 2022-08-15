@@ -1,4 +1,6 @@
-# Summary
+# Using the Android Calculator App
+
+## Summary
 
 This section will explain how to find the calculator app on your android phone and how to use it. With the app you will be able to solve math problems using addition, subtraction, division, and multiplication. Clearing the data on the calculator and backspacing typos will also be covered below. Additionally there are features that allow you to convert units of measurements and use a scientific calculator. 
 
