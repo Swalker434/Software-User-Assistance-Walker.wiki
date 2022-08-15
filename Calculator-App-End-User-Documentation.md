@@ -6,20 +6,20 @@ This section will explain how to find the calculator app on your android phone a
 
 Locating the app on your phone begins by looking at the home screen. 
 
-![Android Home Screen](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/Screenshot_20220815-134037_One%20UI%20Home.jpg?raw=true)
+![Home Page](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/Home%20Screen.jpg)
 
 1. Place your finger at the bottom of your phone screen and drag up to access all the apps installed on your phone.  
 2. You can locate the app by looking for the calculator app visually or tapping the search bar at the top of the screen. Doing so will open your keyboard to enter text. The icon for the calculator will appear. 
 
-
-
+![Apps Screen](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/apps.jpg?raw=true)
 
 
 ## Using the App
 
 Now that the app is open you can use it to perform a basic addition problem. 
 
-(Insert pic)
+![Calculator](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/calculator.jpg)
+
 1. Input the first number from your math problem.
 2. Press +.
 3. Input your next number.
@@ -39,4 +39,4 @@ If you would like to use different functions, use the following symbols for the 
 * If you want to try your problem again simply press C.
 * If you want to backspace the last number, Press the X above the calculators to undo.
 
-{Insert Picture}
+![Undo](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/calculator%20undo.jpg)
