@@ -12,3 +12,11 @@ here vis my content.
 ![It's me!](https://github.com/Swalker434/Software-User-Assistance-Walker/blob/main/468A4822-Edit%20(1).jpg)
 
 [swalker434@gmail.com](mailto:swalker434@gmail.com)
+
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=9AU7fPr6D4k">
+  <img src="https://img.youtube.com/vi/9AU7fPr6D4k/0.jpg" style="width:100%;">
+</a>
+<div/>
+
+https://www.youtube.com/watch?v=wfLPZS12Cus
